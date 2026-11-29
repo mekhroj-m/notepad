@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: hsl(0, 0%, 70%);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    margin: 10px;
+    text-align: center;
+}
+
+textarea {
+    padding: 1rem;
+    border: 1px solid;
+    background-color: lightgray;
+    width: 95%;
+    height: 95vh;
+} 
+
+textarea:focus {
+    outline: none;
+}
